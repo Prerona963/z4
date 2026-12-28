@@ -1,0 +1,2875 @@
+@media only screen and (max-width: 500px) {
+  /* header responsive css starts here */
+  .navbar {
+    height: 60px;
+  }
+  .navbar-brand img {
+    width: 155px;
+  }
+  .navbar-brand {
+    margin-right: 0px;
+  }
+  .header-bttn {
+    display: none;
+  }
+  .navbar .fa-bars-staggered {
+    color: rgb(20, 81, 0);
+    font-size: 20px;
+  }
+  .drawer-header img {
+    width: 200px;
+    margin-top: 2.5px;
+    margin-left: 5px;
+  }
+  .btn-close {
+    --bs-btn-close-size: 2rem;
+    color: rgb(20, 81, 0);
+  }
+  .drawer-body {
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 30px;
+  }
+  .drawer-body ul {
+    gap: 25px;
+  }
+  /* header responsive css ends here */
+  /* hero section responsive css starts here */
+  .hero-sec {
+    height: 48vh;
+  }
+  .hero-content {
+    padding: 25px;
+  }
+  .hero-content h6 {
+    font-size: 12.5px;
+    margin-bottom: 5px;
+  }
+  .hero-content h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+  }
+  .hero-content p {
+    font-size: 14px;
+    width: 100%;
+    margin-bottom: 30px;
+  }
+  .hero-bttn {
+    font-size: 14px;
+    padding: 12px 20px;
+  }
+  /* hero section responsive css ends here */
+  /* about section responsive css starts here */
+  .about-sec {
+    padding-top: 50px;
+    padding-bottom: 150px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-left: 0;
+  }
+  .about-sec .row {
+    flex-direction: column-reverse;
+    gap: 30px;
+  }
+  .about-sec .col-6 {
+    width: 100%;
+  }
+  .about-right {
+    text-align: center;
+    align-items: center;
+  }
+  .about-right h6 {
+    font-size: 12.5px;
+    margin-bottom: 5px;
+  }
+  .about-right h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  .about-right p {
+    font-size: 14px;
+    width: 95%;
+    margin-bottom: 60px;
+  }
+  .about-right .row {
+    flex-direction: column;
+    gap: 28px;
+    margin-left: 15px;
+  }
+  .about-box-wrap {
+    width: 80%;
+    margin: 0 20px;
+    padding: 0px 15px 2px;
+  }
+  .about-box-icon {
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    font-size: 20px;
+    top: -25px;
+  }
+  .about-box-wrap h4 {
+    font-size: 18px;
+    margin-top: 20px;
+  }
+  .about-box-wrap p {
+    font-size: 13px;
+  }
+  .about-bttn {
+    margin-top: 35px;
+    font-size: 14px;
+    padding: 12px 24px;
+  }
+  .about-bttn .fa-angles-right {
+    font-size: 13px;
+  }
+  .about-left {
+    padding-left: 40px;
+  }
+  .about-img1 {
+    left: -15px;
+    top: 0px;
+  }
+  .about-img1 .img-ani img {
+    width: 80%;
+    border-radius: 20px;
+  }
+  .about-img3 {
+    left: 80px;
+    bottom: 30px;
+    right: 0px;
+  }
+  .about-img3 .img-ani img {
+    width: 90%;
+    border-radius: 20px;
+  }
+  .about-img2-box a img {
+    width: 70%;
+    border-width: 6px;
+  }
+  .about-img2-box a {
+    top: 18%;
+    right: 1em;
+  }
+  /* about section responsive css ends here */
+  /* product section responsive css starts here */
+  .product-sec {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .product-sec h6 {
+    font-size: 12.5px;
+    margin-bottom: 5px;
+  }
+  .product-sec h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    width: 80%;
+    margin-left: 38px;
+  }
+  .product-sec .owl-carousel .owl-stage-outer {
+    height: 400px;
+  }
+  .product-sec .owl-carousel .owl-stage {
+    padding-left: 60px;
+  }
+  .product-item {
+    width: 70%;
+  }
+  .product-bttn {
+    font-size: 14px;
+    padding: 12px 26px;
+  }
+  .blefttree-ani,
+  .righttree-ani {
+    width: 100px;
+  }
+  .leaf-ani {
+    left: 5px;
+    width: 20px;
+  }
+  .butterfly-ani {
+    right: 5px;
+    width: 25px;
+  }
+  @keyframes shapeMover {
+    0% {
+      transform: translateY(0px) rotate(15deg);
+    }
+    50% {
+      transform: translateY(-300px) rotate(-30deg);
+    }
+    100% {
+      transform: translateY(0px) rotate(15deg);
+    }
+  }
+  /* product section responsive css ends here */
+  /* fact section responsive css starts here */
+  .fact-sec {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  .fact-sec .row {
+    flex-direction: column;
+  }
+  .fact-sec .col-6 {
+    width: 100%;
+  }
+  .factr-bg {
+    top: 370px;
+    left: 0px;
+    width: 100%;
+    height: 49.5%;
+    border-radius: 0 0 20px 20px;
+  }
+  .fact-left h2 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  .fact-left h6 {
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-left: 48px;
+  }
+  .hr-line,
+  .hr-line1 {
+    width: 45%;
+    margin-left: 100px;
+  }
+  .fact-left p {
+    font-size: 12.5px;
+    text-align: center;
+    margin-left: 40px;
+    margin-bottom: 20px;
+  }
+  .fact-left .row {
+    flex-direction: row;
+    gap: 10px;
+  }
+  .fact-left .col-4 {
+    width: 31.5%;
+  }
+  .falbx h4 {
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+  .falbx {
+    margin-bottom: 15px;
+    margin-left: 5px;
+  }
+  .falbx p {
+    font-size: 10px;
+    margin: 0;
+  }
+  .fact-right {
+    padding-left: 0px;
+    padding-top: 60px;
+  }
+  .fact-right h2 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  .fact-right h5 {
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-left: 28px;
+  }
+  .author-box {
+    gap: 18px;
+    justify-content: center;
+  }
+  .author-box img {
+    width: 65px;
+  }
+  .author-boxdes h6 {
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+  .author-boxdes p {
+    font-size: 12px;
+    margin: 0;
+  }
+  .fact-right-corner {
+    transform: rotate(90deg);
+    top: 535px;
+    right: -10px;
+    width: 200px;
+  }
+  .quote-left {
+    top: 50px;
+    left: 60px;
+    width: 35px;
+    height: 35px;
+  }
+  .quote-left .fa-quote-left {
+    font-size: 17px;
+  }
+  /* fact section responsive css ends here */
+  /* video section responsive css starts here */
+  .video-sec {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .video-sec video {
+    width: 80%;
+    border-radius: 30px 0;
+    border-width: 7.5px;
+  }
+  /* video section responsive css ends here */
+  /* uses section responsive css starts here */
+  .uses-sec {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 10px;
+    padding-right: 10px;
+    overflow: hidden;
+  }
+  .uses-sec h6 {
+    font-size: 12.5px;
+    margin-bottom: 5px;
+  }
+  .uses-sec h2 {
+    font-size: 28px;
+    width: 80%;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  .uses-sec .row {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .uses-sec .col-4 {
+    width: 80%;
+  }
+  .uses-box {
+    width: 100%;
+    padding: 20px 20px 15px 20px;
+    border-radius: 8px;
+    border-width: 4.5px;
+  }
+  .uses-boxfl {
+    margin-top: 0;
+  }
+  .uses-box img {
+    width: 58px;
+    margin-top: 7px;
+  }
+  .uses-box h5 {
+    font-size: 16px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+  }
+  .uses-box p {
+    font-size: 11.5px;
+    margin-bottom: 10px;
+  }
+  .uses-boxpb {
+    padding-bottom: 30px;
+  }
+  /* uses section responsive css ends here */
+  /* comment section responsive css starts here */
+  .comment-sec {
+    padding-top: 50px;
+    padding-bottom: 180px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .comment-item img {
+    width: 75px !important;
+    margin-bottom: 15px;
+    border-width: 4px;
+  }
+  .comment-item p {
+    font-size: 12px;
+    margin-left: 0;
+    text-align: center;
+    width: 80%;
+    margin-bottom: 15px;
+  }
+  .comment-item ul {
+    gap: 4px;
+    margin-bottom: 8px;
+  }
+  .comment-item ul li {
+    font-size: 11px;
+  }
+  .comment-item h5 {
+    font-size: 12px;
+  }
+  /* comment section responsive css ends here */
+  /* back to top responsive css starts here */
+  .back_to_top {
+    display: none !important;
+  }
+  /* back to top responsive css ends here */
+  /* footer responsive css starts here */
+  .footer-sec {
+    height: 75vh;
+  }
+  /* contact part responsive css starts here */
+  .contact-box {
+    flex-direction: column;
+    gap: 12px;
+    bottom: 518px;
+    left: 30px;
+    width: 85%;
+    padding: 130px 20px;
+  }
+  .contact-box h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    width: 100%;
+    text-align: center;
+    margin-top: -50px;
+  }
+  #c-frm {
+    padding: 4.5px 9px;
+    height: 50px;
+    width: 300px;
+  }
+  #frm {
+    font-size: 14px;
+    width: 280px;
+  }
+  #bttn {
+    padding: 10px 18px;
+    right: 50%;
+    transform: translateX(50%);
+    bottom: -60px;
+    font-size: 14px;
+    width: 125px;
+    height: 40px;
+  }
+  /* contact part responsive css ends here */
+  .footer-cnt {
+    margin-top: -10px;
+  }
+  .footer-cnt img {
+    height: 50px;
+    margin-bottom: 30px;
+  }
+  .footer-cnt .row {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .footer-cnt .row .col-4 {
+    width: 100%;
+  }
+  .ft-bx {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  .ft-bx h4 {
+    font-size: 17px;
+    margin-bottom: 5px;
+  }
+  .ft-bx p {
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+  .footer-links li a {
+    font-size: 16px;
+  }
+  .footer-social {
+    gap: 15px;
+    margin-bottom: 10px;
+  }
+  .footer-copyright {
+    font-size: 13px;
+    margin-top: 10px;
+  }
+  /* footer responsive css ends here */
+
+  /* products page responsive css starts here */
+  /* hero section responsive css starts here */
+  .phero-sec h2 a {
+    font-size: 28px;
+  }
+  .phero-sec h6 a {
+    font-size: 15px;
+  }
+  /* hero section responsive css ends here */
+  /* heighlighted products section responsive css starts here */
+  .hpro-sec {
+    padding: 50px 10px;
+    overflow: hidden;
+  }
+  .hpro-sec .row {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .hpro-sec .col-3 {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .hpro-box1,
+  .hpro-box2,
+  .hpro-box3,
+  .hpro-box4 {
+    width: 78%;
+    height: 230px;
+    padding: 28px;
+    border-radius: 18px;
+  }
+  .pr-bx h4 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    margin-left: 0;
+  }
+  .pr-bx a p {
+    font-size: 12.5px;
+    margin-left: 0;
+  }
+  .img-phro1 {
+    bottom: -40px;
+    right: -90px;
+  }
+  .img-phro2 {
+    bottom: -50px;
+    right: -30px;
+  }
+  .img-phro3 {
+    bottom: -60px;
+    right: -90px;
+  }
+  .img-phro4 {
+    bottom: -15px;
+    right: -30px;
+  }
+  .hpro-box4 img {
+    width: 120px;
+  }
+  .hpro-box2 img {
+    width: 200px;
+  }
+  /* heighlighted products section responsive css ends here */
+  /* criteria section responsive css starts here */
+  .criteria-sec {
+    padding: 50px 10px;
+    overflow: hidden;
+  }
+  .criteria-sec h2 {
+    font-size: 28px;
+    margin-bottom: 5px;
+  }
+  .criteria-sec p {
+    font-size: 15px;
+    margin-bottom: 25px;
+  }
+  .criteria-sec .row {
+    margin-top: 10px;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .criteria-sec .col-4 {
+    width: 100%;
+  }
+  .pp-cri {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+  .pp-cri img {
+    width: 600px;
+    margin-left: 0px;
+  }
+  .cri-bxl {
+    gap: 20px;
+    padding-top: 20px;
+    margin-right: 0px;
+  }
+  .cri-bx img {
+    width: 55px;
+    margin-bottom: 16px;
+    margin-right: 0px;
+  }
+  .cri-bx .d-flex {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .cri-bx h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    width: 75%;
+    text-align: center;
+  }
+  .cri-bx p {
+    font-size: 13px;
+    width: 80%;
+    text-align: center;
+  }
+  .cri-bx {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .cri-bxr {
+    gap: 20px;
+    padding-top: 20px;
+    margin-left: 0px;
+  }
+  .cb-img {
+    margin: 20px 0;
+  }
+  .cb-img:before {
+    width: 60px;
+    height: 1.5px;
+    left: 125px;
+  }
+  .cb-img:after {
+    width: 60px;
+    height: 1.5px;
+    left: 230px;
+  }
+  .crift-400 {
+    margin-top: 40px;
+  }
+  .crift-400 .row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+  .crift-400 .col-3 {
+    width: 47.37%;
+  }
+  .img-ed {
+    height: 63px;
+    width: 63px;
+    padding: 10px;
+    border-radius: 22%;
+    border-width: 3px;
+    margin-bottom: 15px;
+  }
+  .cnt-bxc h4 {
+    font-size: 17px;
+    margin-bottom: 10px;
+  }
+  .cnt-bxc p {
+    font-size: 13px;
+  }
+  /* criteria section responsive css ends here */
+  /* product section responsive css starts here */
+  .pproduct-sec {
+    padding: 50px 10px 190px 10px;
+    overflow: hidden;
+  }
+  .pproduct-sec h6 {
+    font-size: 12.5px;
+    margin-bottom: 5px;
+  }
+  .pproduct-sec h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+  :root {
+    --visible-cards: 1;
+    --card-gap: 10px;
+  }
+
+  .top-sale-section {
+    padding: 28px 12px 44px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .tabs-nav {
+    gap: 7px;
+    margin-bottom: 20px;
+  }
+
+  .tab-btn {
+    padding: 4px 5px 8px;
+    gap: 6px;
+  }
+
+  .tab-icon {
+    width: 25px;
+    height: 25px;
+  }
+
+  .tab-label {
+    font-size: 11px;
+  }
+
+  .carousel-wrapper {
+    padding: 0 16px;
+  }
+
+  .carousel-arrow {
+    width: 30px;
+    height: 30px;
+  }
+  .product-title {
+    font-size: 16px;
+    margin-bottom: 5px;
+  }
+  .product-rating {
+    gap: 4px;
+    font-size: 11px;
+  }
+  .carousel-dots {
+    gap: 5px;
+    margin-top: 16px;
+  }
+  .carousel-arrow svg {
+    width: 15px;
+    height: 15px;
+  }
+  /* product section responsive css ends here */
+  /* products page responsive css ends here */
+
+  /* company page responsive css starts here */
+  /* about section responsive css starts here */
+  .cabout-sec {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .cabout-sec .row {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .cabout-sec .col-6 {
+    width: 100%;
+  }
+  .cabout-right {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+  .cabout-right h6 {
+    font-size: 12.5px;
+    margin-bottom: 5px;
+  }
+  .cabout-right h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  .cabout-right p {
+    font-size: 13px;
+  }
+  /* about section responsive css ends here */
+  /* process section responsive css starts here */
+  .cprocess-sec {
+    --circle: 96px;
+    --offset: 0px;
+    --step-w: 100%;
+    padding: 50px 10px;
+  }
+  .cprocess-sec h6 {
+    font-size: 12.5px;
+    margin-bottom: 5px;
+  }
+  .cprocess-sec h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  .cprocess-sec p {
+    font-size: 13px;
+    width: 80%;
+  }
+  .cprocess-sec .process__pill {
+    margin-top: 40px;
+    font-size: 12.5px;
+    padding: 9px 18px;
+  }
+  .cprocess-sec .timeline {
+    margin-top: 24px;
+    max-width: 330px;
+  }
+
+  .cprocess-sec .timeline__list {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .cprocess-sec .step {
+    flex-direction: row;
+    align-items: center;
+    gap: 18px;
+    max-width: 100%;
+    margin: 0;
+    text-align: left;
+  }
+  .cprocess-sec .step--1,
+  .cprocess-sec .step--3 {
+    margin-top: 0;
+  }
+
+  .cprocess-sec .step--2,
+  .cprocess-sec .step--4 {
+    flex-direction: row-reverse;
+    text-align: right;
+  }
+
+  .cprocess-sec .step__media {
+    flex: 0 0 auto;
+  }
+  .cprocess-sec .step__body {
+    margin-top: 0;
+    flex: 1;
+  }
+
+  .cprocess-sec .step__badge {
+    position: absolute;
+    top: 0;
+    left: -2px;
+    z-index: 3;
+    margin: 0;
+    width: 24px;
+    height: 24px;
+  }
+  .cprocess-sec .step--2 .step__badge,
+  .cprocess-sec .step--4 .step__badge {
+    left: auto;
+    right: -2px;
+  }
+
+  .cprocess-sec .step__title {
+    font-size: 16px;
+  }
+  .cprocess-sec .step__text {
+    font-size: 12.5px;
+  }
+  .cprocess-sec .step__circle {
+    width: 111px;
+    height: 111px;
+  }
+  /* process section responsive css ends here */
+  /* faq section responsive css starts here */
+  .faq-sec {
+    padding: 50px 10px 190px 10px;
+  }
+  .faq-sec h6 {
+    font-size: 12.5px;
+    margin-bottom: 5px;
+  }
+  .faq-sec h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+  .faq-sec .accordion {
+    width: 100%;
+    gap: 10px;
+  }
+  .faq-sec .accordion-header {
+    padding: 6px 10px;
+    border-radius: 10px 10px 0 0;
+    font-size: 13px;
+    font-weight: 400;
+  }
+  .faq-sec .accordion-header svg {
+    width: 9.5px;
+    height: 9.5px;
+    margin-left: 2px;
+  }
+  .faq-sec .accordion-body {
+    padding: 11px 10px 6px 10px;
+    font-size: 11px;
+    border-radius: 0 0 10px 10px;
+    border-width: 1.5px;
+  }
+  /* faq section responsive css ends here */
+  /* company page responsive css ends here */
+  /* contact page responsive css starts here */
+  /* contact section responsive css starts here  */
+  .ccontact-sec {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  /* map part responsive css starts here */
+  .map-part {
+    border-radius: 0 30px 0 30px;
+    height: 500px;
+    width: 100%;
+  }
+  .map-part iframe {
+    width: 100%;
+    height: 5000px;
+    border-radius: 0 30px 0 30px;
+  }
+  /* map part responsive css ends here */
+  .ccontact-box {
+    border-radius: 17px;
+    padding-top: 25px;
+    padding-right: 12px;
+    padding-bottom: 25px;
+    padding-left: 18px;
+    width: 88%;
+    margin-top: -200px;
+  }
+  .ccontact-box h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  .ccontact-box p {
+    font-size: 15px;
+  }
+  .ccontact-form .row {
+    flex-direction: column;
+  }
+  .ccontact-form .row .col-6 {
+    width: 100%;
+  }
+  #cet-frm {
+    padding: 8px 16px;
+    height: 45px;
+    width: 300px;
+    margin-top: 0px;
+    font-size: 14px;
+  }
+  #cet-frm1 {
+    padding: 8px 16px;
+    height: 45px;
+    width: 300px;
+    margin-top: 1px;
+    font-size: 14px;
+  }
+  #cet-frm2 {
+    padding: 8px 16px;
+    height: 100px;
+    width: 300px;
+    margin-top: 1px;
+    font-size: 14px;
+  }
+  #cet-frm::placeholder,
+  #cet-frm1::placeholder,
+  #cet-frm2::placeholder {
+    font-size: 14px;
+  }
+  #cet-bttn {
+    margin-top: 14px;
+    padding: 12px 26px;
+    font-size: 14px;
+  }
+  /* contact section responsivecss ends here  */
+  /* footer responsive css starts here */
+  .cfooter-cnt {
+    margin-top: 140px;
+  }
+  /* footer responsive css ends here */
+  /* contact page responsive css ends here */
+
+  /* events page responsive css starts here */
+  /* events section responsive css starts here */
+  .events-sec {
+    padding: 50px 10px 170px 10px;
+  }
+  .events-sec .row {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .events-sec .col-4 {
+    width: 90%;
+  }
+  .events-item {
+    width: 100%;
+    padding: 20px 20px 15px 20px;
+    margin-bottom: 10px;
+  }
+  .events-item-img {
+    height: 180px;
+    overflow: hidden;
+    margin-bottom: 5px;
+  }
+  .events-imgbox1,
+  .events-imgbox2,
+  .events-imgbox3,
+  .events-imgbox4,
+  .events-imgbox5,
+  .events-imgbox6 {
+    height: 180px;
+  }
+  .events-cnt {
+    padding: 12px 3px 3px 3px;
+  }
+  .events-cnt h3 {
+    font-size: 17px;
+  }
+  .mt-final {
+    margin-top: 0px;
+  }
+  .events-item ul {
+    padding-top: 8px;
+  }
+  .events-item ul li p {
+    font-size: 11.5px;
+  }
+  .events-item ul li h6 {
+    font-size: 13px;
+  }
+  /* events section responsive css ends here */
+  /* events page responsive css ends here */
+}
+
+@media only screen and (min-width: 501px) and (max-width: 800px) {
+  /* header responsive css starts here */
+  .navbar {
+    height: 70px;
+  }
+  .navbar .container {
+    margin-left: 50px;
+  }
+  .navbar-brand {
+    margin-right: 0px;
+  }
+  .navbar-brand img {
+    width: 200px;
+    margin-left: -30px;
+  }
+  .header-bttn {
+    display: none;
+  }
+  .navbar .fa-bars-staggered {
+    color: rgb(20, 81, 0);
+    font-size: 21px;
+    margin-right: -70px;
+  }
+  .drawer-header img {
+    width: 200px;
+    margin-top: 5px;
+    margin-left: 10px;
+  }
+  .btn-close {
+    --bs-btn-close-size: 2rem;
+    color: rgb(20, 81, 0);
+  }
+  .drawer-body {
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 30px;
+  }
+  .drawer-body ul {
+    gap: 25px;
+  }
+  .nav-item a {
+    font-size: 18px;
+  }
+  /* header responsive css ends here */
+  /* hero section responsive css starts here */
+  .hero-sec {
+    height: 60vh;
+  }
+  .hero-content h6 {
+    font-size: 15px;
+    margin-bottom: 14px;
+  }
+  .hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+  }
+  .hero-content p {
+    font-size: 15px;
+    width: 100%;
+    margin-bottom: 40px;
+  }
+  .hero-bttn {
+    font-size: 14.5px;
+    padding: 13px 26px;
+  }
+  .hero-bttn .fa-angles-right {
+    font-size: 12px;
+  }
+  /* hero section responsive css ends here */
+  /* about section responsive css starts here */
+  .about-sec {
+    padding-top: 60px;
+    padding-bottom: 210px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: 0;
+    overflow: hidden;
+  }
+  .about-sec .row {
+    flex-direction: column-reverse;
+    gap: 30px;
+  }
+  .about-sec .col-6 {
+    width: 100%;
+  }
+  .about-right {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+  }
+  .about-right h6 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  .about-right h2 {
+    font-size: 40px;
+    margin-bottom: 13px;
+  }
+  .about-right p {
+    font-size: 15px;
+    width: 100%;
+    margin-bottom: 40px;
+  }
+  .about-right .row {
+    flex-direction: row;
+  }
+  .about-right .col-6 {
+    width: 47.2%;
+  }
+  .about-box-wrap {
+    margin: 20px 0 25px 0;
+    padding: 0px 15px 2px;
+    width: 100%;
+  }
+  .about-box-wrap h4 {
+    margin-top: 30px;
+    font-size: 17px;
+  }
+  .about-box-wrap p {
+    font-size: 13px;
+  }
+  .about-box-icon {
+    width: 48px;
+    height: 48px;
+    line-height: 48px;
+    font-size: 17px;
+  }
+  .about-bttn {
+    margin-top: 20px;
+    font-size: 14.5px;
+    padding: 13px 26px;
+  }
+  .about-bttn .fa-angles-right {
+    font-size: 12px;
+  }
+  .about-img1 {
+    left: -5px;
+  }
+  .about-img1 .img-ani img {
+    width: 80%;
+    border-radius: 20px;
+  }
+  .about-img3 {
+    right: -100px;
+  }
+  .about-img3 .img-ani img {
+    width: 80%;
+    border-radius: 20px;
+  }
+  .about-img2-box a img {
+    width: 90%;
+  }
+  .about-img2-box a {
+    right: 4em;
+  }
+  .about-img2-box a img {
+    border-width: 7px;
+  }
+  /* about section responsive css ends here */
+  /* product section responsive css starts here */
+  .product-sec {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 15px;
+    padding-right: 15px;
+    overflow: hidden;
+  }
+  .product-sec h6 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  .product-sec h2 {
+    font-size: 40px;
+    width: 80%;
+    margin-bottom: 30px;
+    text-align: center;
+    margin-left: 65px;
+  }
+  .product-item {
+    padding: 19px 21px 15px 21px;
+  }
+  .product-icon a img {
+    width: 60px;
+    height: 60px;
+    padding: 5px;
+  }
+  .product-cnt h3 {
+    margin-top: 15px;
+    font-size: 16px;
+  }
+  .product-cnt h6 {
+    font-size: 12.5px;
+  }
+  .product-sec .owl-carousel .owl-stage-outer {
+    height: 340px;
+  }
+  .product-social ul li {
+    height: 37px;
+    width: 37px;
+  }
+  .product-social ul li a {
+    font-size: 11px;
+  }
+  .product-bttn {
+    font-size: 14.5px;
+    padding: 13px 26px;
+  }
+  .blefttree-ani,
+  .righttree-ani {
+    width: 170px;
+  }
+  .leaf-ani {
+    left: 20px;
+    width: 30px;
+  }
+  .butterfly-ani {
+    right: 20px;
+    width: 35px;
+  }
+  @keyframes shapeMover {
+    0% {
+      transform: translateY(0px) rotate(15deg);
+    }
+    50% {
+      transform: translateY(-300px) rotate(-30deg);
+    }
+    100% {
+      transform: translateY(0px) rotate(15deg);
+    }
+  }
+  /* product section responsive css ends here */
+  /* fact section responsive css starts here */
+  .fact-sec {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 22px;
+    overflow: hidden;
+  }
+  .fact-sec .row {
+    flex-direction: column;
+  }
+  .fact-sec .col-6 {
+    width: 100%;
+  }
+  .fact-left h2 {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  .fact-left h6 {
+    font-size: 17px;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-left: 70px;
+  }
+  .hr-line,
+  .hr-line1 {
+    width: 35%;
+    margin-left: 170px;
+  }
+  .fact-left p {
+    font-size: 14.5px;
+    text-align: center;
+    margin-left: 60px;
+    margin-bottom: 28px;
+  }
+  .fact-left .row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  .fact-left .col-4 {
+    width: 32.1%;
+  }
+  .falbx h4 {
+    font-size: 17px;
+    margin-bottom: 5px;
+  }
+  .falbx {
+    margin-bottom: 28px;
+    margin-left: 10px;
+  }
+  .falbx p {
+    font-size: 13px;
+    margin-left: -10px;
+    text-align: center;
+  }
+  .quote-left {
+    top: 25px;
+    left: 110px;
+    width: 42px;
+    height: 42px;
+  }
+  .quote-left .fa-quote-left {
+    font-size: 20px;
+  }
+  .factr-bg {
+    top: 400px;
+    left: 0px;
+    width: 100%;
+    height: 51.3%;
+    border-radius: 0 0 22px 22px;
+  }
+  .fact-right {
+    padding-left: 0px;
+    padding-top: 35px;
+  }
+  .fact-right h2 {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  .fact-right h5 {
+    font-size: 17px;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-left: 28px;
+  }
+  .author-box {
+    gap: 22px;
+    justify-content: center;
+  }
+  .author-box img {
+    width: 70px;
+  }
+  .author-boxdes h6 {
+    font-size: 17px;
+    margin-bottom: 5px;
+  }
+  .author-boxdes p {
+    font-size: 13px;
+    margin: 0;
+  }
+  .fact-right-corner {
+    transform: rotate(90deg);
+    top: 580px;
+    right: -10px;
+    width: 250px;
+  }
+  /* fact section responsive css ends here */
+  /* video section responsive css starts here */
+  .video-sec {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .video-sec video {
+    width: 88%;
+    border-radius: 60px 0;
+    border-width: 8px;
+  }
+  /* video section responsive css ends here */
+  /* uses section responsive css starts here */
+  .uses-sec {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .uses-sec h6 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  .uses-sec h2 {
+    font-size: 40px;
+    margin-bottom: 30px;
+    width: 80%;
+    text-align: center;
+  }
+  .uses-sec .row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .uses-sec .col-4 {
+    width: 47%;
+  }
+  .uses-box {
+    width: 100%;
+    padding: 15px 15px 10px 15px;
+    border-radius: 10px;
+    border-width: 4.8px;
+  }
+  .uses-boxfl {
+    margin-top: 0;
+  }
+  .uses-box h5 {
+    font-size: 14.5px;
+    margin-bottom: 12px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+  }
+  .uses-box p {
+    font-size: 11.5px;
+    font-weight: 200;
+  }
+  .uses-box img {
+    width: 55px;
+  }
+  .uses-boxpb-650 {
+    padding-bottom: 30px;
+  }
+  .usebx-mt650 {
+    margin-top: 20px;
+  }
+  /* uses section responsive css ends here */
+  /* comment section responsive css starts here */
+  .comment-sec {
+    padding-top: 60px;
+    padding-bottom: 210px;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+  .comment-item img {
+    width: 74px !important;
+    margin-bottom: 20px;
+    border-width: 4px;
+  }
+  .comment-item p {
+    font-size: 13px;
+    margin-bottom: 15px;
+    width: 75%;
+  }
+  .comment-item ul {
+    gap: 4px;
+    margin-bottom: 8px;
+  }
+  .comment-item ul li {
+    font-size: 11.5px;
+  }
+  .comment-item h5 {
+    font-size: 13px;
+  }
+  /* owl carousel nav responsive css starts here */
+  .comment-slider .owl-prev,
+  .comment-slider .owl-next {
+    width: 44px;
+    height: 44px;
+    font-size: 18px !important;
+  }
+  .comment-slider .owl-prev {
+    top: 44%;
+    left: -8px;
+    margin-left: 5px;
+  }
+  .comment-slider .owl-next {
+    top: 44%;
+    right: -8px;
+    margin-right: 5px;
+  }
+  /* owl carousel nav responsive css ends here */
+  /* comment section responsive css ends here */
+  /* back to top responsive css starts here */
+  .back_to_top {
+    display: none !important;
+  }
+  /* back to top responsive css ends here */
+  /* footer responsive css starts here */
+  .fh-800 {
+    height: 85vh;
+  }
+  /* contact part responsive css starts here */
+  .contact-box {
+    flex-direction: column;
+    gap: 15px;
+    width: 85%;
+    padding: 150px 25px;
+    bottom: 580px;
+    left: 53px;
+  }
+  .contact-box h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    width: 80%;
+    text-align: center;
+    margin-top: -70px;
+    margin-left: 10px;
+  }
+  #c-frm {
+    padding: 4.5px 9px;
+    height: 55px;
+    width: 350px;
+  }
+  #frm {
+    width: 310px;
+  }
+  #bttn {
+    right: 50%;
+    transform: translateX(50%);
+    bottom: -60px;
+  }
+  /* contact part responsive ends here */
+  .footer-cnt {
+    margin-top: 30px;
+  }
+  .footer-cnt img {
+    height: 65px;
+    margin-bottom: 30px;
+  }
+  .footer-cnt .row {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .footer-cnt .row .col-4 {
+    width: 100%;
+  }
+  .ft-bx {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  .ft-bx h4 {
+    font-size: 18px;
+    margin-bottom: 5px;
+  }
+  .ft-bx p {
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+  .footer-links li a {
+    font-size: 16px;
+  }
+  .footer-social {
+    gap: 15px;
+    margin-bottom: 10px;
+  }
+  .footer-copyright {
+    font-size: 13.5px;
+    margin-top: 10px;
+  }
+  /* footer responsive css ends here */
+  /* products page responsive css starts here */
+  /* hero section responsive css starts here */
+  .phero-sec h2 a {
+    font-size: 40px;
+  }
+  .phero-sec h6 a {
+    font-size: 16px;
+  }
+  /* hero section responsive css ends here */
+  /* heighlighted products section responsive css starts here */
+  .hpro-sec {
+    padding: 60px 15px;
+    overflow: hidden;
+  }
+  .hpro-sec .row {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .hpro-sec .col-3 {
+    width: 48%;
+  }
+  .hpro-box1,
+  .hpro-box2,
+  .hpro-box3,
+  .hpro-box4 {
+    width: 100%;
+    height: 230px;
+    padding: 28px;
+    border-radius: 18px;
+  }
+  .pr-bx h4 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    margin-left: 0;
+  }
+  .pr-bx a p {
+    font-size: 12.5px;
+    margin-left: 0;
+  }
+  .img-phro1 {
+    bottom: -40px;
+    right: -90px;
+  }
+  .img-phro2 {
+    bottom: -50px;
+    right: -30px;
+  }
+  .img-phro3 {
+    bottom: -60px;
+    right: -90px;
+  }
+  .img-phro4 {
+    bottom: -15px;
+    right: -30px;
+  }
+  .hpro-box4 img {
+    width: 120px;
+  }
+  .hpro-box2 img {
+    width: 200px;
+  }
+  .mft-800 {
+    margin-top: 20px;
+  }
+  /* heighlighted products section responsive css ends here */
+  /* criteria section responsive css starts here */
+  .criteria-sec {
+    padding: 60px 15px;
+  }
+  .criteria-sec h2 {
+    font-size: 40px;
+    margin-bottom: 8px;
+  }
+  .criteria-sec p {
+    font-size: 15.5px;
+    margin-bottom: 30px;
+  }
+  .criteria-sec .row {
+    margin-top: 10px;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .criteria-sec .col-4 {
+    width: 100%;
+  }
+  .pp-cri {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+  .pp-cri img {
+    width: 900px;
+    margin-left: 0px;
+  }
+  .cri-bxl {
+    gap: 12px;
+    padding-top: 25px;
+    margin-right: 0px;
+  }
+  .cri-bx {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .cri-bx .d-flex {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .cri-bx img {
+    width: 63px;
+    margin-bottom: 15px;
+    margin-right: 0px;
+  }
+  .cri-bx h3 {
+    font-size: 17px;
+    margin-bottom: 18px;
+    text-align: center;
+    width: 100%;
+  }
+  .cri-bx p {
+    font-size: 12.5px;
+    text-align: center;
+    width: 90%;
+  }
+  .cri-bxr {
+    gap: 20px;
+    padding-top: 5px;
+    margin-left: 0px;
+  }
+  .cb-img {
+    margin: 23px 0;
+  }
+  .cb-img:before {
+    width: 80px;
+    left: 200px;
+  }
+  .cb-img:after {
+    width: 80px;
+    left: 316px;
+  }
+  .crift-800 {
+    margin-top: 40px;
+  }
+  .crift-800 .row {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+  }
+  .img-ed {
+    height: 60px;
+    width: 60px;
+    padding: 12px;
+    border-radius: 22%;
+    border-width: 3px;
+    margin-bottom: 15px;
+  }
+  .cnt-bxc h4 {
+    font-size: 15.5px;
+    margin-bottom: 8px;
+  }
+  .cnt-bxc p {
+    font-size: 11.5px;
+    margin-bottom: 0px;
+  }
+  /* criteria section responsive css ends here */
+  /* product section responsive css starts here */
+  .pproduct-sec {
+    padding: 60px 15px 210px 15px;
+  }
+  .pproduct-sec h6 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  .pproduct-sec h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+  }
+  :root {
+    --visible-cards: 2;
+    --card-gap: 16px;
+  }
+
+  .top-sale-section {
+    padding: 36px 16px 52px;
+  }
+
+  .tabs-nav {
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  .tab-btn {
+    padding: 5px 6px 8px;
+  }
+
+  .tab-icon {
+    width: 30px;
+    height: 30px;
+  }
+  .tab-label {
+    font-size: 14px;
+  }
+
+  .carousel-wrapper {
+    padding: 0 20px;
+  }
+  .carousel-arrow {
+    width: 37px;
+    height: 37px;
+  }
+  .product-title {
+    font-size: 16.5px;
+    margin-bottom: 7px;
+  }
+  .product-rating {
+    gap: 6px;
+    font-size: 12px;
+  }
+  .carousel-dots {
+    gap: 7px;
+    margin-top: 20px;
+  }
+  .carousel-arrow svg {
+    width: 17px;
+    height: 17px;
+  }
+  /* product section responsive css ends here */
+  /* products page responsive css ends here */
+
+  /* company page responsive css starts here */
+  /* about section responsive css starts here */
+  .cabout-sec {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .cabout-sec .row {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .cabout-sec .col-6 {
+    width: 90%;
+  }
+  .cabout-right {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+  .cabout-right h6 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  .cabout-right h2 {
+    font-size: 40px;
+    margin-bottom: 13px;
+  }
+  .cabout-right p {
+    font-size: 15px;
+    width: 90%;
+  }
+  /* about section responsive css ends here */
+  /* process section responsive css starts here */
+  .cprocess-sec {
+    padding: 60px 15px;
+  }
+  .cprocess-sec h6 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  .cprocess-sec h2 {
+    font-size: 40px;
+    margin-bottom: 13px;
+  }
+  .cprocess-sec p {
+    font-size: 15px;
+    width: 90%;
+  }
+  .cprocess-sec .timeline {
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+  .cprocess-sec .step {
+    max-width: 150px;
+  }
+  .cprocess-sec .step__circle {
+    width: 100px;
+    height: 100px;
+  }
+  .cprocess-sec .step__title {
+    font-size: 14px;
+  }
+  .cprocess-sec .step__text {
+    font-size: 10.5px;
+  }
+  .cprocess-sec .step__badge {
+    width: 22px;
+    height: 22px;
+    font-size: 7px;
+  }
+  .cprocess-sec .process__pill {
+    font-size: 12px;
+    margin-top: -5px;
+    gap: 9px;
+    padding: 8px 16px;
+  }
+  /* process section responsive css ends here */
+  /* faq section responsive css starts here */
+  .faq-sec {
+    padding: 60px 15px 212px 15px;
+  }
+  .faq-sec h6 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  .faq-sec h2 {
+    font-size: 40px;
+    margin-bottom: 30px;
+    width: 80%;
+  }
+  .faq-sec .accordion {
+    width: 100%;
+    gap: 10.5px;
+  }
+  .faq-sec .accordion-header {
+    padding: 10px 15px;
+    border-radius: 12px 12px 0 0;
+    font-size: 14px;
+  }
+  .faq-sec .accordion-header svg {
+    width: 15.5px;
+    height: 15.5px;
+  }
+  .faq-sec .accordion-body {
+    border-radius: 0 0 12px 12px;
+    padding: 14px 15px 8px 15px;
+    font-size: 12px;
+    border-width: 1.75px;
+  }
+  /* faq section responsive css ends here */
+  /* company page responsive css ends here */
+
+  /* contact page responsive css starts here */
+  /* contact section responsive css starts here  */
+  .ccontact-sec {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  /* map part responsive css starts here */
+  .map-part {
+    border-radius: 0 40px 0 40px;
+    height: 625px;
+  }
+  .map-part iframe {
+    width: 100%;
+    height: 5000px;
+    border-radius: 0 40px 0 40px;
+  }
+  /* map part responsive css ends here */
+  .ccontact-box {
+    border-radius: 21px;
+    padding-top: 30px;
+    padding-right: 40px;
+    padding-bottom: 40px;
+    padding-left: 40px;
+    width: 88%;
+    margin-top: -280px;
+  }
+  .ccontact-box h2 {
+    font-size: 40px;
+    margin-bottom: 13px;
+    width: 80%;
+    text-align: center;
+    margin-left: 40px;
+  }
+  .ccontact-box p {
+    font-size: 16px;
+  }
+  .ccontact-form .row {
+    flex-direction: column;
+  }
+  .ccontact-form .row .col-6 {
+    width: 100%;
+  }
+  #cet-frm {
+    padding: 8px 16px;
+    height: 50px;
+    width: 400px;
+    margin-top: 0px;
+    font-size: 14px;
+  }
+  #cet-frm1 {
+    padding: 8px 16px;
+    height: 50px;
+    width: 400px;
+    margin-top: 1px;
+    font-size: 14px;
+  }
+  #cet-frm2 {
+    padding: 8px 16px;
+    height: 111px;
+    width: 400px;
+    margin-top: 1px;
+    font-size: 14px;
+  }
+  #cet-bttn {
+    margin-top: 10px;
+    font-size: 14.5px;
+    padding: 13px 26px;
+  }
+  /* contact section responsivecss ends here  */
+
+  /* footer responsive css starts here */
+  .cfooter-cnt {
+    margin-top: 130px;
+  }
+  /* footer section responsive css ends here */
+  /* contact page responsive css ends here */
+
+  /* events page responsive css starts here */
+  /* events section responsive css starts here */
+  .events-sec {
+    padding: 60px 15px 200px 15px;
+  }
+  .events-sec .row {
+    flex-wrap: wrap;
+  }
+  .events-sec .col-4 {
+    width: 50%;
+  }
+  .events-item {
+    width: 100%;
+    padding: 17px 17px 12px 17px;
+    margin-bottom: 10px;
+  }
+  .events-item-img {
+    height: 150px;
+    overflow: hidden;
+    margin-bottom: 4.5px;
+  }
+  .events-imgbox1,
+  .events-imgbox2,
+  .events-imgbox3,
+  .events-imgbox4,
+  .events-imgbox5,
+  .events-imgbox6 {
+    height: 150px;
+  }
+  .events-cnt {
+    padding: 10px 3px 3px 3px;
+  }
+  .events-cnt h3 {
+    font-size: 13.5px;
+    font-weight: 400;
+  }
+  .mt-final {
+    margin-top: 0px;
+  }
+  .events-item ul {
+    padding-top: 3px;
+  }
+  .events-item ul li p {
+    font-size: 10px;
+  }
+  .events-item ul li h6 {
+    font-size: 11px;
+  }
+  .mte-650 {
+    margin-top: 15px;
+  }
+  /* events section responsive css ends here */
+  /* events page responsive css ends here */
+}
+
+@media only screen and (min-width: 801px) and (max-width: 1300px) {
+  /* header responsive css starts here */
+  .navbar {
+    height: 73px;
+  }
+  .navbar-brand {
+    margin-right: 280px;
+  }
+  .navbar-brand img {
+    width: 222px;
+    margin-left: -75px;
+  }
+  .nav-item a {
+    font-size: 13.5px;
+  }
+  .header-bttn {
+    font-size: 14.5px;
+    padding: 12px 21px;
+    margin-right: -75px;
+  }
+  /* header responsive css ends here */
+  /* hero section responsive css starts here */
+  .hero-sec {
+    height: 78vh;
+  }
+  .hero-content h6 {
+    font-size: 15px;
+    margin-bottom: 14px;
+  }
+  .hero-content h1 {
+    font-size: 53px;
+    margin-bottom: 16px;
+  }
+  .hero-content p {
+    font-size: 16px;
+    margin-bottom: 38px;
+  }
+  .hero-bttn {
+    font-size: 14px;
+    padding: 13px 28px;
+  }
+  /* hero section responsive css ends here */
+  /* about section responsive css starts here */
+  .about-sec {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-left: 0;
+    overflow: hidden;
+  }
+  .about-left {
+    margin-top: 22px;
+  }
+  .about-img1 {
+    left: -48px;
+  }
+  .about-img1 .img-ani img {
+    width: 78%;
+    border-radius: 20px;
+  }
+  .about-img3 {
+    right: -50px;
+  }
+  .about-img3 .img-ani img {
+    width: 78%;
+    border-radius: 20px;
+  }
+  .about-img2-box a img {
+    width: 80%;
+    border-width: 6px;
+  }
+  .about-img2-box a {
+    right: 5em;
+  }
+  .about-right {
+    margin-left: 20px;
+    margin-right: -50px;
+  }
+  .about-right h6 {
+    font-size: 15px;
+    margin-bottom: 7px;
+  }
+  .about-right h2 {
+    font-size: 46px;
+    margin-bottom: 11px;
+  }
+  .about-right p {
+    font-size: 14.5px;
+    width: 100%;
+    margin-bottom: 40px;
+  }
+  .about-box-wrap {
+    margin: 0;
+    padding: 0px 18px 5px;
+  }
+  .about-box-icon {
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    font-size: 20px;
+    top: -25px;
+  }
+  .about-box-wrap h4 {
+    font-size: 16.5px;
+    margin-top: 15px;
+  }
+  .about-box-wrap p {
+    font-size: 12px;
+  }
+  .about-bttn {
+    margin-top: 20px;
+    font-size: 14px;
+    padding: 13px 28px;
+  }
+  /* about section responsive css ends here */
+  /* product section responsive css starts here */
+  .product-sec {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 10px;
+    padding-right: 10px;
+    overflow: hidden;
+  }
+  .product-sec h6 {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+  .product-sec h2 {
+    font-size: 46px;
+    margin-bottom: 27px;
+  }
+  .product-item {
+    padding: 19px 21px 15px 21px;
+  }
+  .product-icon a img {
+    width: 58px;
+    height: 58px;
+    padding: 5px;
+  }
+  .product-cnt h3 {
+    margin-top: 15px;
+    font-size: 16px;
+  }
+  .product-cnt h6 {
+    font-size: 11px;
+  }
+  .product-sec .owl-carousel .owl-stage-outer {
+    height: 303px;
+  }
+  .product-social ul li {
+    height: 33px;
+    width: 33px;
+  }
+  .product-social ul li a {
+    font-size: 11px;
+  }
+  .product-bttn {
+    font-size: 14px;
+    padding: 13px 28px;
+  }
+  .blefttree-ani,
+  .righttree-ani {
+    width: 160px;
+  }
+  .leaf-ani {
+    left: 30px;
+    width: 30px;
+  }
+  .butterfly-ani {
+    right: 30px;
+    width: 35px;
+  }
+  /* product section responsive css ends here */
+  /* fact section responsive css starts here */
+  .fact-sec {
+    padding: 60px 10px;
+    overflow: hidden;
+  }
+  .fact-left h2 {
+    font-size: 46px;
+    margin-bottom: 10px;
+  }
+  .fact-left h6 {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+  .hr-line,
+  .hr-line1 {
+    width: 70px;
+    height: 1.8px;
+    margin-bottom: 15px;
+  }
+  .fact-left p {
+    font-size: 14px;
+    margin-bottom: 28px;
+  }
+  .falbx h4 {
+    font-size: 16px;
+    margin-bottom: 7px;
+  }
+  .falbx p {
+    font-size: 12px;
+  }
+  .falbxs {
+    border-right-width: 1.8px;
+  }
+  .fact-right {
+    padding-left: 50px;
+  }
+  .fact-right h2 {
+    font-size: 46px;
+    margin-bottom: 12px;
+  }
+  .fact-right h5 {
+    font-size: 16px;
+    margin-bottom: 18px;
+  }
+  .quote-left {
+    width: 42px;
+    height: 42px;
+  }
+  .quote-left .fa-quote-left {
+    font-size: 20px;
+  }
+  .author-box {
+    gap: 18px;
+  }
+  .author-box img {
+    width: 65px;
+  }
+  .author-boxdes h6 {
+    font-size: 16px;
+    margin-bottom: 5px;
+  }
+  .author-boxdes p {
+    font-size: 12px;
+    margin: 0;
+  }
+  /* fact section responsive css ends here */
+  /* video section responsive css starts here */
+  .video-sec {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .video-sec video {
+    width: 70%;
+    border-radius: 70px 0;
+    border-width: 9.5px;
+  }
+  /* video section responsive css ends here */
+  /* uses section responsive css starts here */
+  .uses-sec {
+    padding: 60px 10px;
+    overflow: hidden;
+  }
+  .uses-sec h6 {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+  .uses-sec h2 {
+    font-size: 46px;
+    margin-bottom: 30px;
+  }
+  .uses-box {
+    width: 95%;
+    padding: 15px 15px 10px 15px;
+    border-radius: 13px;
+    border-width: 4.8px;
+  }
+  .uses-boxfl {
+    margin-top: 40px;
+  }
+  .uses-boxpb {
+    padding-bottom: 26px;
+  }
+  .uses-box h5 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    font-weight: 500;
+  }
+  .uses-box p {
+    font-size: 11px;
+    font-weight: 300;
+  }
+  .uses-box img {
+    width: 55px;
+  }
+  /* uses section responsive css ends here */
+  /* comment section responsive css starts here */
+  .comment-sec {
+    padding: 60px 10px 170px 10px;
+  }
+  .comment-item img {
+    width: 74px !important;
+    margin-bottom: 20px;
+    border-width: 4px;
+  }
+  .comment-item p {
+    font-size: 14px;
+    margin-bottom: 18px;
+    width: 60%;
+  }
+  .comment-item ul {
+    gap: 4px;
+    margin-bottom: 8px;
+  }
+  .comment-item ul li {
+    font-size: 12px;
+  }
+  .comment-item h5 {
+    font-size: 14px;
+  }
+  /* owl carousel nav responsive css starts here */
+  .comment-slider .owl-prev,
+  .comment-slider .owl-next {
+    width: 45px;
+    height: 45px;
+    font-size: 18px !important;
+  }
+  .comment-slider .owl-prev {
+    top: 45%;
+    left: 5em;
+    margin-left: 6px;
+  }
+  .comment-slider .owl-next {
+    top: 45%;
+    right: 5em;
+    margin-right: 6px;
+  }
+  /* owl carousel nav responsive css ends here */
+  /* comment section responsive css ends here */
+  /* back to top responsive css starts here */
+  .back_to_top i:before {
+    height: 22px;
+    width: 22px;
+  }
+  .back_to_top {
+    padding: 10px;
+    margin: 12px;
+  }
+  .back_to_top i {
+    font-size: 18px;
+  }
+  /* back to top responsive css ends here */
+  /* footer responsive css starts here */
+  /* contact part responsive css starts here  */
+  .contact-box {
+    padding: 25px 30px;
+    width: 80%;
+    border-radius: 40px 0 40px 0;
+    left: 111px;
+    bottom: 495px;
+  }
+  .contact-box h2 {
+    font-size: 39px;
+  }
+  #c-frm {
+    padding: 4.5px 9px;
+    height: 50px;
+    width: 380px;
+  }
+  #frm {
+    font-size: 13.5px;
+    width: 360px;
+  }
+  #frm::placeholder {
+    font-size: 13.5px;
+  }
+  #bttn {
+    padding: 10px 18px;
+    font-size: 13.5px;
+    width: 125px;
+    height: 40px;
+    bottom: 5px;
+  }
+  /* contact part responsivecss ends here  */
+  .footer-cnt {
+    margin-top: 8px;
+    gap: 8px;
+  }
+  .footer-cnt img {
+    height: 60px;
+    margin-top: 0;
+  }
+  .ft-bx {
+    margin-top: 30px;
+    width: 250px;
+    margin-bottom: 18px;
+  }
+  .ft-bx h4 {
+    font-size: 17px;
+    margin-bottom: 8px;
+  }
+  .ft-bx p {
+    font-size: 13px;
+    margin-bottom: 8px;
+  }
+  .footer-links {
+    gap: 10px;
+    margin-bottom: 17px;
+  }
+  .footer-links li a {
+    font-size: 15px;
+  }
+  .footer-social {
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+  .footer-social li a {
+    padding: 8px;
+    height: 30px;
+    width: 30px;
+    font-size: 13px;
+  }
+  .footer-copyright {
+    font-size: 13.5px;
+    margin-top: 8px;
+  }
+  /* footer responsive css ends here */
+  /* products page responsive css starts here */
+  /* hero section responsive css starts here */
+  .phero-sec h2 a {
+    font-size: 46px;
+  }
+  .phero-sec h6 {
+    font-size: 15px;
+  }
+  /* hero section responsive css ends here */
+  /* heighlighted products section responsive css starts here */
+  .hpro-sec {
+    padding: 60px 10px;
+    overflow: hidden;
+  }
+  .hpro-box1,
+  .hpro-box2,
+  .hpro-box3,
+  .hpro-box4 {
+    width: 100%;
+    height: 230px;
+    padding: 28px;
+    border-radius: 18px;
+  }
+  .pr-bx h4 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    margin-left: 0;
+  }
+  .pr-bx a p {
+    font-size: 12.5px;
+    margin-left: 0;
+  }
+  .img-phro1 {
+    bottom: -30px;
+    right: -70px;
+  }
+  .img-phro2 {
+    bottom: -35px;
+    right: -20px;
+  }
+  .img-phro3 {
+    bottom: -30px;
+    right: -80px;
+  }
+  .img-phro4 {
+    bottom: -5px;
+    right: -10px;
+  }
+  .hpro-box4 img {
+    width: 120px;
+  }
+  .hpro-box2 img {
+    width: 170px;
+  }
+  /* heighlighted products section responsive css ends here */
+  /* criteria section responsive css starts here */
+  .criteria-sec {
+    padding: 60px 10px;
+    overflow: hidden;
+  }
+  .criteria-sec h2 {
+    font-size: 46px;
+    margin-bottom: 8px;
+  }
+  .criteria-sec p {
+    font-size: 16px;
+    margin-bottom: 35px;
+  }
+  .criteria-sec .row {
+    margin-top: 45px;
+  }
+  .cri-bx {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .cri-bx .d-flex {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  .cri-bx img {
+    width: 48px;
+    margin-bottom: 0;
+    margin-right: 18px;
+  }
+  .cri-bx h3 {
+    font-size: 15px;
+    margin-bottom: 0px;
+    width: 75%;
+  }
+  .cri-bx p {
+    font-size: 11px;
+    width: 90%;
+  }
+  .pp-cri img {
+    width: 800px;
+    margin-left: -30px;
+  }
+  .cri-bxl {
+    gap: 0;
+    padding-top: 25px;
+    margin-right: 15px;
+  }
+  .cri-bxr {
+    gap: 30px;
+    margin-left: 30px;
+  }
+  .cb-img:before {
+    width: 90px;
+    left: 43%;
+  }
+  .cb-img:after {
+    width: 90px;
+    left: 56.5%;
+  }
+  .img-ed {
+    height: 64px;
+    width: 64px;
+    padding: 12px;
+    border-radius: 23%;
+    border-width: 3.5px;
+    margin-bottom: 17px;
+  }
+  .cnt-bxc h4 {
+    font-size: 19px;
+    margin-bottom: 10px;
+  }
+  .cnt-bxc p {
+    font-size: 13px;
+    margin-bottom: 0px;
+  }
+  /* criteria section responsive css ends here */
+  /* product section responsive css starts here */
+  .pproduct-sec {
+    padding: 60px 10px 170px 10px;
+  }
+  .pproduct-sec h6 {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+  .pproduct-sec h2 {
+    font-size: 46px;
+    margin-bottom: 30px;
+  }
+  :root {
+    --visible-cards: 4;
+    --card-gap: 20px;
+  }
+
+  .top-sale-section {
+    padding: 44px 18px 56px;
+  }
+
+  .tabs-nav {
+    gap: 30px;
+  }
+  .tab-icon {
+    width: 33px;
+    height: 33px;
+  }
+  .tab-label {
+    font-size: 13.2px;
+  }
+  .carousel-arrow {
+    width: 33px;
+    height: 33px;
+  }
+  .product-title {
+    font-size: 16px;
+    margin-bottom: 6.8px;
+  }
+  .product-rating {
+    gap: 8px;
+    font-size: 13px;
+  }
+  .carousel-dots {
+    gap: 5px;
+    margin-top: 7px;
+  }
+  .carousel-arrow svg {
+    width: 16.5px;
+    height: 16.5px;
+  }
+  /* product section responsive css ends here */
+  /* products page responsive css ends here */
+  /* company page responsive css starts here */
+  /* about section responsive css starts here */
+  .cabout-sec {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .cabout-right {
+    margin-right: -80px;
+  }
+  .cabout-right h6 {
+    font-size: 15px;
+    margin-bottom: 7px;
+  }
+  .cabout-right h2 {
+    font-size: 46px;
+    margin-bottom: 12px;
+  }
+  .cabout-right p {
+    font-size: 14.5px;
+  }
+  /* about section responsive css ends here */
+  /* process section responsive css starts here */
+  .cprocess-sec {
+    --circle: 92px;
+    --offset: 110px;
+    --step-w: 140px;
+    --ring: 3px;
+    padding: 60px 10px;
+  }
+  .cprocess-sec h6 {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+  .cprocess-sec h2 {
+    font-size: 46px;
+    margin-bottom: 13px;
+  }
+  .cprocess-sec p {
+    font-size: 14px;
+    width: 50%;
+  }
+  .cprocess-sec .timeline {
+    margin-top: 35px;
+    max-width: 800px;
+  }
+  .cprocess-sec .step {
+    max-width: 222px;
+  }
+  .cprocess-sec .step__circle {
+    width: 120px;
+    height: 120px;
+  }
+  .cprocess-sec .step__title {
+    font-size: 15px;
+  }
+  .cprocess-sec .step__text {
+    font-size: 11.5px;
+  }
+  .cprocess-sec .step__badge {
+    width: 25px;
+    height: 25px;
+    font-size: 10px;
+  }
+  .cprocess-sec .process__pill {
+    font-size: 12px;
+    gap: 9px;
+    padding: 8px 16px;
+  }
+  /* process section responsive css ends here */
+  /* faq section responsive css starts here */
+  .faq-sec {
+    padding: 60px 10px 175px 10px;
+  }
+  .faq-sec h6 {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+  .faq-sec h2 {
+    font-size: 46px;
+    margin-bottom: 30px;
+  }
+  .faq-sec .accordion {
+    width: 88%;
+    gap: 11px;
+  }
+  .faq-sec .accordion-header {
+    padding: 14px 20px;
+    border-radius: 14px 14px 0 0;
+    font-size: 16px;
+  }
+  .faq-sec .accordion-header svg {
+    width: 18px;
+    height: 18px;
+  }
+  .faq-sec .accordion-body {
+    padding: 18px 20px 14px 20px;
+    font-size: 14px;
+    border-radius: 0 0 14px 14px;
+    border-width: 1.9px;
+  }
+  /* faq section responsive css ends here */
+  /* company page responsive css ends here */
+
+  /* contact page responsive css starts here */
+  /* contact section responsive css starts here  */
+  .ccontact-sec {
+    padding: 60px 10px;
+  }
+  /* map part responsive css starts here */
+  .map-part {
+    border-radius: 0 50px 0 50px;
+    height: 650px;
+  }
+  .map-part iframe {
+    width: 100%;
+    height: 5000px;
+    border-radius: 0 50px 0 50px;
+  }
+  /* map part responsive css ends here */
+  .ccontact-box {
+    border-radius: 23px;
+    padding-top: 33px;
+    padding-right: 47px;
+    padding-bottom: 47px;
+    padding-left: 47px;
+    width: 85%;
+    margin-top: -280px;
+  }
+  .ccontact-box h2 {
+    font-size: 45px;
+  }
+  .ccontact-box p {
+    font-size: 17.3px;
+  }
+  #cet-frm {
+    padding: 14px 28px;
+    height: 53px;
+    width: 355px;
+    margin-top: 28px;
+    font-size: 14px;
+  }
+  #cet-frm1 {
+    padding: 14px 28px;
+    height: 53px;
+    width: 355px;
+    margin-top: 21px;
+    font-size: 14px;
+  }
+  #cet-frm2 {
+    padding: 14px 28px;
+    height: 200px;
+    width: 727px;
+    margin-top: 21px;
+    font-size: 14px;
+  }
+  #cet-frm::placeholder,
+  #cet-frm1::placeholder,
+  #cet-frm2::placeholder {
+    font-size: 14px;
+  }
+  #cet-bttn {
+    margin-top: 14px;
+    padding: 14px 30px;
+    font-size: 14px;
+  }
+  /* contact section responsivecss ends here  */
+  /* footer responsive css starts here */
+  .cfooter-cnt {
+    margin-top: 175px;
+  }
+  /* footer responsive css ends here */
+  /* contact page responsive css ends here */
+
+  /* events page responsive css starts here */
+  /* events section responsive css starts here */
+  .events-sec {
+    padding: 60px 10px 175px 10px;
+  }
+  .events-item {
+    width: 98%;
+    padding: 20px 20px 15px 20px;
+    margin-bottom: 10px;
+  }
+  .events-item-img {
+    height: 180px;
+    overflow: hidden;
+    margin-bottom: 4.5px;
+  }
+  .events-imgbox1,
+  .events-imgbox2,
+  .events-imgbox3,
+  .events-imgbox4,
+  .events-imgbox5,
+  .events-imgbox6 {
+    height: 180px;
+  }
+  .events-cnt {
+    padding: 14px 4px 4px 4px;
+  }
+  .events-cnt h3 {
+    font-size: 16px;
+    margin-bottom: 33px;
+  }
+  .mt-final {
+    margin-top: 33px;
+  }
+  .events-item ul {
+    padding-top: 9px;
+  }
+  .events-item ul li p {
+    font-size: 11px;
+  }
+  .events-item ul li h6 {
+    font-size: 13px;
+  }
+  /* events section responsive css ends here */
+  /* events page responsive css ends here */
+}
